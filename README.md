@@ -2,6 +2,25 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.5.
 
+## Kata3 Prompt
+
+```
+Kata 3 — Metadata vs Runtime Code
+Task:
+Create a component and attempt to:
+1.	Move template into the class body
+2.	Move selector into the class body
+3.	Keep them inside @Component
+Constraints:
+•	Use Angular compiler errors as feedback
+•	Do not “fix” with hacks
+Deliverable:
+•	One valid component
+•	One invalid attempt (commented)
+Reflection Trigger:
+Why must Angular read this information before runtime?
+```
+
 ## Development server
 
 To start a local development server, run:
